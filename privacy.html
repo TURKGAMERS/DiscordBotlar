@@ -7,81 +7,77 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
+  <div class="bg-glow"></div>
+  <div class="bg-grid"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
       <a href="index.html" class="brand">
-        <div class="logo-n">N</div>
+        <div class="logo-badge">N</div>
         <span>NEXORA</span>
       </a>
-      <nav>
+      <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html" class="active">Privacy</a>
       </nav>
-    </header>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-glass">Back Home</a>
+      </div>
+    </div>
+  </header>
 
-    <main class="card">
+  <main class="container">
+    <article class="legal-card">
       <h1>Privacy Policy</h1>
-      <p class="subtitle">Last Updated: December 27, 2026</p>
+      <p class="legal-date">Last Updated: December 27, 2026</p>
 
       <p>
-        This Privacy Policy explains what information the <strong>NEXORA</strong> Discord bot ("the Bot")
-        collects, how it is used, and how you can request deletion of your data.
+        This Privacy Policy describes how <strong>NEXORA</strong> handles data when you interact with the Bot on Discord.
       </p>
 
       <h2>1. Data We Collect</h2>
-      <p>To operate properly, NEXORA may store only the minimum necessary technical identifiers:</p>
       <ul>
-        <li><strong>Discord Server (Guild) IDs & Channel IDs:</strong> To save server-specific settings (such as prefix, log channels, or match notification channels).</li>
-        <li><strong>Discord User IDs:</strong> Used only when required for moderation logs, permissions, or user-triggered settings.</li>
-        <li><strong>Bot Configuration Data:</strong> Custom preferences set by server administrators.</li>
+        <li><strong>Server (Guild) & Channel IDs:</strong> Stored to remember server settings, notification channels, and preferences.</li>
+        <li><strong>User IDs:</strong> Processed only when required for moderation actions, permissions, or user-configured features.</li>
+        <li><strong>Configuration Data:</strong> Custom preferences set by server administrators.</li>
       </ul>
       <p>
-        <strong>We do NOT collect or store</strong> private messages (DMs), passwords, email addresses,
-        payment details, or message contents beyond temporary command processing.
+        <strong>We do NOT collect or store</strong> direct messages (DMs), passwords, payment info, or chat history beyond temporary command execution.
       </p>
 
-      <h2>2. How We Use Data</h2>
-      <p>Collected data is used strictly to:</p>
+      <h2>2. How Data Is Used</h2>
       <ul>
-        <li>Deliver core bot commands, notifications, and server configuration features.</li>
-        <li>Prevent abuse, spam, and unauthorized access.</li>
-        <li>Maintain and improve bot stability and performance.</li>
+        <li>To provide bot commands, moderation tools, and automated notifications.</li>
+        <li>To prevent abuse and maintain service stability.</li>
       </ul>
 
-      <h2>3. Data Sharing & Third Parties</h2>
+      <h2>3. Data Sharing</h2>
       <p>
-        We never sell, rent, or trade user data to third parties. External APIs (such as public sports score feeds)
-        are queried without sending personal user information.
+        We never sell or share user data with third parties. Public external APIs (such as live sports score feeds) are queried without transmitting personal user data.
       </p>
 
-      <h2>4. Data Retention & Removal</h2>
+      <h2>4. Data Retention & Deletion Requests</h2>
       <p>
-        Configuration data is retained only as long as the Bot remains in your server or until removal is requested.
-        Server administrators can disable features at any time via bot commands.
-      </p>
-      <p>
-        <strong>Data Deletion Request:</strong> Any user or server owner may request complete deletion of stored IDs
-        or configuration data by contacting us via our
-        <a class="inline" href="https://discord.gg/DAVET_KODUN" target="_blank" rel="noopener">Discord Support Server</a>
-        or by emailing <a class="inline" href="mailto:destek@ornekmail.com">destek@ornekmail.com</a>.
-        Requests are processed within 7 days.
+        Configuration data is kept only while NEXORA is active on a server or until deletion is requested.
+        To request immediate deletion of your data, contact us through our
+        <a href="https://discord.gg/DAVET_KODUN" target="_blank" rel="noopener">Support Server</a> or email
+        <a href="mailto:destek@ornekmail.com">destek@ornekmail.com</a>. Requests are completed within 7 days.
       </p>
 
       <h2>5. Children's Privacy</h2>
       <p>
-        NEXORA does not knowingly collect data from anyone under the age of 13 (or the applicable age of digital consent).
+        NEXORA does not knowingly collect data from users under the age of 13.
       </p>
+    </article>
 
-      <h2>6. Contact Us</h2>
-      <p>
-        If you have any questions about this Privacy Policy, reach out at
-        <a class="inline" href="mailto:destek@ornekmail.com">destek@ornekmail.com</a>
-        or via our <a class="inline" href="https://discord.gg/DAVET_KODUN" target="_blank" rel="noopener">Discord Support Server</a>.
-      </p>
-    </main>
-
-    <footer>© 2026 NEXORA Bot.</footer>
-  </div>
+    <footer class="footer">
+      <span>© 2026 NEXORA Bot.</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </footer>
+  </main>
 </body>
 </html>
